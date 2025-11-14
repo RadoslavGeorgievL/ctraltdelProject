@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{412BCC6E-E8A7-43F2-8A2E-CFC4CB779F28}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>HousingApp</RootNamespace>
+    <AssemblyName>HousingApp</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SqlClient, Version=4.6.1.5, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SqlClient.4.8.5\lib\net461\System.Data.SqlClient.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\AdminAgreements.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminAgreements.Designer.cs">
+      <DependentUpon>AdminAgreements.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminComp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminComp.Designer.cs">
+      <DependentUpon>AdminComp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\Adminpage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\Adminpage.Designer.cs">
+      <DependentUpon>Adminpage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminRules.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminRules.Designer.cs">
+      <DependentUpon>AdminRules.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AdminUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Admin\AdminUser.Designer.cs">
+      <DependentUpon>AdminUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\AgreeementsUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\AgreeementsUser.Designer.cs">
+      <DependentUpon>AgreeementsUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\Agreements.cs" />
+    <Compile Include="Classes\Complaint.cs" />
+    <Compile Include="Hleader\LeaderHomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hleader\LeaderHomePage.Designer.cs">
+      <DependentUpon>LeaderHomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hleader\TasksCreationPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hleader\TasksCreationPage.Designer.cs">
+      <DependentUpon>TasksCreationPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\ComplaintPage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\ComplaintPage.Designer.cs">
+      <DependentUpon>ComplaintPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="User\HomePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\HomePage.Designer.cs">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\HousingDbManager.cs" />
+    <Compile Include="Classes\Jobs.cs" />
+    <Compile Include="Classes\Person.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Classes\Rule.cs" />
+    <Compile Include="User\RulePage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="User\RulePage.Designer.cs">
+      <DependentUpon>RulePage.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Admin\AdminAgreements.resx">
+      <DependentUpon>AdminAgreements.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminComp.resx">
+      <DependentUpon>AdminComp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\Adminpage.resx">
+      <DependentUpon>Adminpage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminRules.resx">
+      <DependentUpon>AdminRules.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AdminUser.resx">
+      <DependentUpon>AdminUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hleader\LeaderHomePage.resx">
+      <DependentUpon>LeaderHomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Hleader\TasksCreationPage.resx">
+      <DependentUpon>TasksCreationPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\AgreeementsUser.resx">
+      <DependentUpon>AgreeementsUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\ComplaintPage.resx">
+      <DependentUpon>ComplaintPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="User\HomePage.resx">
+      <DependentUpon>HomePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="User\RulePage.resx">
+      <DependentUpon>RulePage.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2794704.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kisspng-computer-icons-download-icon-design-rules-icon-5b3255e9a55db9.8072870015300254496774.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2560148-200.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\student_house_bv.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4345573.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2560148-2001.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1997401.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6497469.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\93634.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
